@@ -1,0 +1,266 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif, system-ui;
+}
+
+body {
+   background-color: #0B1D2A;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+}
+
+/* NAVIGATION BAR CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo-img{
+    height: 150px;   
+    width: auto;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0B1D2A;
+    padding: 2px 15px; 
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #F8F9FA;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    margin: 0 10px;   
+}
+.nav-links a:hover{
+     color: #F2C94C;
+}
+.button{
+   background-color:#D4A017;
+    color: #FFFFFF;
+    font-size: 15px;
+    border: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    border-radius: 18px;
+    padding: 10px;
+    cursor: pointer;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.button:hover{
+     background-color:#A97800;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(242, 201, 76, 0.4);
+}
+.menu-icon{
+    font-size: 28px;
+    color: #F2C94C;
+    display: none;
+    cursor: pointer;
+}
+
+/* checkbox hide */
+
+#menu-toggle{
+    display: none;
+}
+
+
+/* Form Styling */
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px 60px; 
+}
+
+.form-container {
+    background: #ffffff;
+    max-width: 650px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-header h2 {
+    color: #222;
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.form-header p {
+    color: #777;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color:  #A97800;
+    background-color: #fff9fa;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #D4A017;
+    color: #FFFFFF;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #A97800;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+/* ------Media Quries TABLET VIEW------ */
+   @media (max-width: 1024px) {
+
+    .logo-img{
+        height: 120px;
+    }
+
+    .nav-links a{
+        font-size: 18px;
+    }
+
+    .form-container{
+        max-width: 90%;
+        padding: 35px;
+    }
+
+    .form-header h2{
+        font-size: 1.8rem;
+    }
+
+    .form-row{
+        gap: 15px;
+    }
+}
+
+/* ----Media Quries MOBILE VIEW */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .menu-icon{
+        display: block;
+    }
+
+    .nav-links{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #0B1D2A;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+        padding: 20px 0;
+    }
+
+    #menu-toggle:checked + .menu-icon + .nav-links{
+        display: flex;
+    }
+
+    .nav-links a{
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    .logo-img{
+        height: 100px;
+    }
+
+    /* FORM LAYOUT */
+    .main-content{
+        padding: 100px 15px 40px;
+    }
+
+    .form-container{
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .form-header h2{
+        font-size: 1.5rem;
+    }
+
+    .form-header p{
+        font-size: 0.9rem;
+    }
+
+    /* STACK FORM ROWS */
+    .form-row{
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-group{
+        margin-bottom: 15px;
+    }
+
+    input, select{
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+
+    .submit-btn{
+        padding: 14px;
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLust | Book Your Trip</title>
+    <link rel="stylesheet" href="bookingform.css">
+</head>
+<body>
+
+    <!-- navbar -->
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <img src="logo (2).png" alt="logo" class="logo-img">
+            </div>
+
+            <!-- Hidden checkbox -->
+             <input type="checkbox" id="menu-toggle"/>
+
+             <!-- menu icon -->
+              <label for="menu-toggle" class="menu-icon">☰</label>
+
+              <ul class="nav-links">
+                <li><a href="website.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+
+                <li><button class="button">Book Now</button></li>
+              </ul>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="form-container">
+            <div class="form-header">
+                <h2>Ready for Adventure?</h2>
+                <p>Fill in the details below to start your journey.</p>
+            </div>
+
+            <form action="#">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="e.g. Alex Smith" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="alex@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Destination</label>
+                        <select>
+                            <option>Hunza</option>
+                            <option>Neelum Valley</option>
+                            <option>Fairy Medow</option>
+                            <option>Abbottabad</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Departure Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Return Date</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Travelers</label>
+                        <input type="number" min="1" max="10" value="1">
+                    </div>
+                    <div class="form-group">
+                        <label>Travel Class</label>
+                        <select>
+                            <option>Economy</option>
+                            <option>Premium Economy</option>
+                            <option>Business</option>
+                            <option>First Class</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Reserve My Spot</button>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

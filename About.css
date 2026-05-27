@@ -1,0 +1,290 @@
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #F8F9FA;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVIGATION BAR CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo-img{
+    height: 150px;   
+    width: auto;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0B1D2A;
+    padding: 2px 15px; 
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #F8F9FA;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    margin: 0 10px;   
+}
+.nav-links a:hover{
+     color: #F2C94C;
+}
+.button{
+   background-color:#D4A017;
+    color: #FFFFFF;
+    font-size: 15px;
+    border: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    border-radius: 18px;
+    padding: 10px;
+    cursor: pointer;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.button:hover{
+     background-color:#A97800;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(242, 201, 76, 0.4);
+}
+.menu-icon{
+    font-size: 28px;
+    color: #F2C94C;
+    display: none;
+    cursor: pointer;
+}
+
+/* checkbox hide */
+
+#menu-toggle{
+    display: none;
+}
+/* Mobile view */
+@media (max-width: 768px) {
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+    }
+
+    #menu-toggle:checked + .menu-icon + .nav-links {
+        display: flex;
+    }
+}
+
+/* ABOUT HERO */
+.about-hero{
+    background: linear-gradient(rgba(11, 29, 42, 0.418), rgba(11, 29, 42, 0.596)), url('picture2.jpg');
+    background-size: cover;
+    height: 60vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.about-hero h1{
+    color:#F2C94C;
+    font-size: 42px;
+}
+
+/* ABOUT CONTENT */
+.about-section{
+    padding: 60px 80px;
+    text-align: center;
+}
+.about-section h2{
+    color:#0B1D2A;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.about-section p{
+    color:#555;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* FEATURES */
+.features{
+    display:flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.feature-box{
+    background:#ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 28%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.feature-box:hover{
+    transform: translateY(-8px);
+}
+.feature-box h3{
+    color:#D4A017;
+    margin-bottom: 10px;
+}
+
+/* TEAM */
+.team{
+    background-color:#0B1D2A;
+    color:#fff;
+    padding:60px 40px;
+    text-align:center;
+}
+.team h2{
+    color:#F2C94C;
+    margin-bottom:40px;
+}
+.team-members{
+    display:flex;
+    justify-content: space-around;
+}
+.member{
+    text-align:center;
+}
+.member img{
+    height: 120px;
+    width:150px;
+    gap: 40px;
+    margin-bottom:1px;
+    border-radius: 80px;
+}
+
+/* FOOTER */
+.footer{
+    background:#0B1D2A;
+    color:#aaa;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+
+/* ----Media quries TABLET VIEW---- */
+
+   @media (max-width: 1024px) {
+
+    .logo-img{
+        height: 120px;
+    }
+
+    .nav-links a{
+        font-size: 18px;
+    }
+
+    .about-section{
+        padding: 40px 40px;
+    }
+
+    .features{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .feature-box{
+        width: 45%;
+    }
+
+    .team-members{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+/* -----Media Quries MOBILE VIEW----- */
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .menu-icon{
+        display: block;
+    }
+
+    .nav-links{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #0B1D2A;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+        padding: 20px 0;
+    }
+
+    #menu-toggle:checked + .menu-icon + .nav-links{
+        display: flex;
+    }
+
+    .nav-links a{
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    .logo-img{
+        height: 100px;
+    }
+
+    /* HERO */
+    .about-hero{
+        height: 40vh;
+    }
+
+    .about-hero h1{
+        font-size: 28px;
+    }
+
+    /* ABOUT */
+    .about-section{
+        padding: 30px 20px;
+    }
+
+    .about-section h2{
+        font-size: 24px;
+    }
+
+    .about-section p{
+        font-size: 16px;
+    }
+
+    /* FEATURES */
+    .features{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-box{
+        width: 90%;
+    }
+
+    /* TEAM */
+    .team-members{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .member img{
+        height: 100px;
+        width: 100px;
+    }
+
+    /* BUTTON */
+    .button{
+        margin: 10px 0;
+    }
+}
